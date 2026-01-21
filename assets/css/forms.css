@@ -1,5 +1,5 @@
 body{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 0;
     background-color: aqua;
@@ -45,17 +45,18 @@ body{
 }
 .form-group textarea{
     resize: none;
-    height: 50px;
+    height: 15px;
 }
 .btn{
     width: 100%;
     background-color: #3470ca;
     color: white;
     border: none;
-    padding: 12px;
+    padding: 11px;
     font-size: 16px;
     border-radius: 5px;
     cursor: pointer;
+    margin-top: 25px;
 
 }
 .form-container h1{
